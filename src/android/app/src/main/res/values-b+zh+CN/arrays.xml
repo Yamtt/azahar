@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="staticThemeNames">
+        <item>蓝色（默认）</item>
+        <item>青色</item>
+        <item>红色</item>
+        <item>绿色</item>
+        <item>黄色</item>
+        <item>橙色</item>
+        <item>紫色</item>
+        <item>粉色</item>
+        <item>灰色</item>
+    </string-array>
+</resources>
